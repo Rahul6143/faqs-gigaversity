@@ -341,7 +341,6 @@ export default function FAQCarousel() {
             </FlipCard>
           ))}
         </ScrollContainer>
-        {/* commit */}
         <IconButton
           onClick={scrollRight}
           sx={{
